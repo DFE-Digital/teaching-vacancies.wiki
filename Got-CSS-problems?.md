@@ -1,5 +1,7 @@
 I had a problem whereby I couldn't get my browser to see changes in my .scss files.
 
+Before doing the following, make sure you've tried hard-reloading (shift-command-R), emptying the cache, and other fixes like those.
+
 To fix this (and I'm not confident that all steps were necessary), I did the following:
 
 1. bin/drebuild
