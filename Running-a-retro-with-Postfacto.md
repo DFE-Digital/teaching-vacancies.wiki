@@ -18,7 +18,9 @@ The admin user and password are teachingjobs@digital.education.gov.uk and the us
 ## Technical details
 
 [Postfacto GitHub documentation](https://github.com/pivotal/postfacto/blob/master/README.md)
+
 [Deployment documentation](https://github.com/pivotal/postfacto/blob/master/deployment/README.md)
+
 Note: I deployed this using cf-cli. I had to remove the GovUK Paas api endpoint with `cf api --unset` and then set the api endpoint as `https://api.run.pivotal.io` when requested.
 
 We are using a year-long free trial of Pivotal Web Services to host this website, under David Mears' digital education account.
