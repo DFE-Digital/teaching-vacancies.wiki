@@ -14,7 +14,7 @@ After the retro, make sure to 'archive' it (menu -> archive) so that it's blank 
 
 https://tvs-retro.cfapps.io/admin/retros
 
-The admin user and password are teachingjobs@digital.education.gov.uk and the usual password for that account. 
+The admin user is teachingjobs@digital.education.gov.uk and the password is the same as that for the retro. 
 
 ## Technical details
 
