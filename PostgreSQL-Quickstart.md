@@ -6,7 +6,7 @@ You can create a user by:
 psql -U postgres
 ```
 
-* Then creating your user (and giving it superuser permissions):
+* Then creating your user (and giving it superuser permissions, unless you are in a production environment):
 
 ```psql
 # CREATE ROLE testjoiner LOGIN password 'secret';
