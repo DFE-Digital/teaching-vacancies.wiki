@@ -1,3 +1,21 @@
+## Update: we will need to re-deploy elsewhere (or find a new solution) after October 15th:
+
+```
+Dear Pivotal Web Services Free Trial user,
+ 
+Since 2014, Pivotal Web Services (PWS) has been an important resource, serving a variety of your business needs in a convenient and easy way.
+ 
+As VMware invests further across our Tanzu portfolio of offerings, we have decided to prioritize investment in other areas. To this end, we are announcing the End of Availability (EOA) for PWS with an effective date of January 31, 2021. To support this sunset, all trial accounts will be shut off no later than October 15th, 2020. Please ensure that your applications and other data are removed from the PWS system as soon as possible and before this date as we cannot ensure accessibility thereafter.
+ 
+Thank you for using PWS. Please do not hesitate to let us know if you have any questions.
+ 
+Sincerely,
+ 
+The VMware Team
+```
+
+N.B. Elsewhere online I see dates later than October 15th for the End of Availability.
+
 ## Creating a new retro
 
 You don't need to. Please use the same one each time. The url and password are in the topic of the Slack channel called tv_retro. If it's not empty, click 'Menu' -> 'Archive this retro'.
